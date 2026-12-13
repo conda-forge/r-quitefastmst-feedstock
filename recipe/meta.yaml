@@ -3,7 +3,7 @@
 
 package:
   name: r-quitefastmst
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fd1fe6bb60f04a2ac21a0d895fc5546cb8bb4d053ba33c97d2dbace536ea079f
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
